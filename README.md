@@ -1,16 +1,26 @@
-## Hi there 👋
+<h1 align="center">Hi there, I'm Salwa! 👋</h1>
 
-<!--
-**Salwaazha/Salwaazha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://media.giphy.com/media/26BRQTezZrKak4BeE/giphy.gif" width="180" alt="Data Science Vibes"/>
+</p>
 
-Here are some ideas to get you started:
+<p align="center"><b>Data Science Enthusiast • Data Analyst Wannabe</b></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+🎓 A Data Science student with a strong interest in Data Analysis and Data Science.<br>
+🔍 Enjoys exploring patterns and uncovering insights from data.<br>
+💡 Currently learning Python, SQL, statistics, and machine learning.<br>
+
+---
+
+### 📫 Connect with me
+- Email: slwzahra03.com <!-- Ganti dengan emailmu -->
+- LinkedIn: [linkedin.com/in/Salwaazha](https://www.linkedin.com/)
+
+---
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/Salwaazha?style=social" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/Salwaazha/ssz4ii?style=social" alt="ssz4ii stars" />
+</p>
